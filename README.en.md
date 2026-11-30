@@ -37,7 +37,9 @@ This is a summary. The Japanese `README.md` is the authoritative document.
   fruit for the next game, stored on the game disk. A registered default name
   or fruit cannot be cleared with empty input.
 - Rookie mode: a name starting with `R_` or `r_` starts an easier game
-  (a port of fiorenzo's rookie mode).
+  (a port of fiorenzo's rookie mode). You start with better gear and
+  8–11 extra random items; all starting items are identified and uncursed,
+  and their kinds stay identified for items you find later.
 - Identify scrolls: with no item of the requested category, the port prints
   "you have no … to identify" and returns, instead of trapping you in the
   prompt as the original does. The scroll is still consumed.
