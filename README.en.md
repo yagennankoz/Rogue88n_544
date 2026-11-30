@@ -1,0 +1,61 @@
+# Rogue88n_544 — Rogue 5.4.4 for the PC-8801
+
+A port of Rogue (5.4.4 lineage) to the NEC PC-8801, based on
+Fio Cattaneo's fiorenzo1963/rogue (its 5.4.4 mode), reworked for the PC-8801.
+
+Port by YagenNankoz.
+
+This is a summary. The Japanese `README.md` is the authoritative document.
+
+## Requirements
+
+- PC-8801 (V1 mode; targeted at V1S, also runs on SR models)
+- Boots standalone from a single floppy disk image; PC-8801 emulators also work
+
+## How to play
+
+- Insert the disk and reset. If a saved game exists, you are asked
+  "Restore the saved game? (y/n)" — declining keeps the save for the next boot.
+  For a new game, enter your name at "Who are you?".
+- Goal: retrieve the Amulet of Yendor from the bottom level (level 26)
+  and return to the surface alive.
+- Movement: vi keys (`h` `j` `k` `l` `y` `u` `b` `n`), the numeric keypad
+  (`5` rests), or the cursor keys. Uppercase (or SHIFT+movement) runs;
+  CTRL+movement runs carefully, stopping at doors and junctions.
+- Main commands: `,` pick up, `i` inventory, `r` read scroll, `q` quaff potion,
+  `e` eat, `z` zap wand, `t` throw, `w` wield, `W` wear armor, `P`/`R` put on /
+  remove a ring, `s` search, `.` rest, `>` / `<` stairs, `D` discovered items,
+  `o` options, `S` save, `Q` quit, `?` help. See the Japanese README for the
+  full table.
+- Saving: `S` writes to the game disk itself. A save is single-use — restoring
+  deletes it (as in the original). Declining the restore prompt at boot keeps it.
+
+## Differences from the original
+
+- An options screen on `o` (added by this port): five toggles
+  (terse / jump / see_floor / passgo / tombstone) plus the default name and
+  fruit for the next game, stored on the game disk. A registered default name
+  or fruit cannot be cleared with empty input.
+- Rookie mode: a name starting with `R_` or `r_` starts an easier game
+  (a port of fiorenzo's rookie mode).
+- Identify scrolls: with no item of the requested category, the port prints
+  "you have no … to identify" and returns, instead of trapping you in the
+  prompt as the original does. The scroll is still consumed.
+- Wand names: the swapped "lightning" / "invisibility" names in fiorenzo's
+  version are fixed to match their effects (as in the original 5.4.4);
+  generation chances and values remain fiorenzo's.
+- The status line has no suffix for Warrior and shows ` R` for Rookie.
+  Top Ten headings carry no version tag.
+- `v` reports version "5.3-4.4.2020.1" (fiorenzo's version string, unchanged).
+- A fix for the original bug where a monster kept chasing gold the player
+  had already picked up.
+
+## Build
+
+- `Rogue88n_544.d88`, MD5 `f6a2d15d00278038513c35b9ecb32d30`
+
+## License
+
+The game itself is under the BSD 3-clause license. Copyright notices and
+license terms for the original game, the base sources, and the libraries
+used are collected in `THIRD_PARTY_NOTICES`.
