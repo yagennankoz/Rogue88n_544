@@ -58,6 +58,8 @@ This is a summary. The Japanese `README.md` is the authoritative document.
 
 ## License
 
-The game itself is under the BSD 3-clause license. Copyright notices and
-license terms for the original game, the base sources, and the libraries
-used are collected in `THIRD_PARTY_NOTICES`.
+The game itself is under the BSD 3-clause license. `LICENSE` holds the
+copyright notice and license for the PC-8801 port work only (the code and
+changes added by this port). Copyright notices and license terms for the
+original game, the base sources, and the libraries used are collected in
+`THIRD_PARTY_NOTICES`.
