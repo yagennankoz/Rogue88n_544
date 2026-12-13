@@ -51,10 +51,22 @@ This is a summary. The Japanese `README.md` is the authoritative document.
 - `v` reports version "5.3-4.4.2020.1" (fiorenzo's version string, unchanged).
 - A fix for the original bug where a monster kept chasing gold the player
   had already picked up.
+- The year on the tombstone is read from the machine's calendar clock
+  (including on Sundays); if the clock cannot be read it may show 1970.
+- Performance is much improved over earlier builds: walking, wandering
+  monsters, and close combat have no noticeable wait, pickup and the
+  inventory list are quicker, and throwing no longer costs time in
+  proportion to the flight distance. Monsters no longer appear ahead of
+  the turn when you enter a room; they show after that turn's processing.
+  A slight wait can still occur on the turn a monster reaches the item it
+  was heading for, in some save-related processing, on CTRL+`P` (repeat
+  last message), occasionally when descending stairs, zapping a wand, or
+  when a timed effect expires, and when a thrown item vanishes because
+  its landing spot is blocked.
 
 ## Build
 
-- `Rogue88n_544.d88`, MD5 `f6a2d15d00278038513c35b9ecb32d30`
+- Current build sp45: `Rogue88n_544.d88`, MD5 `469dfbc461863082c7020efdfd87f808`
 
 ## License
 
